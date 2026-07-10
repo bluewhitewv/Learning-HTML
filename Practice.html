@@ -3,63 +3,317 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>John Doe | Portfolio</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
     <link rel="stylesheet" href="/CSS/style.css">
-
-
-
 </head>
-
-
-
-
-
 
 <body>
 
+<!--==================== NAVBAR ====================-->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>Portfolio</h2>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+</header>
 
 
-<!-- ol>li*3 -->
-<!-- <ol class="list1">
-    <li></li>
-    <li></li>
-    <li></li>
-</ol> -->
+<!--==================== HERO SECTION ====================-->
+
+<section class="hero" id="home">
+
+    <div class="hero-text">
+
+        <h4>Hello, I'm</h4>
+
+        <h1>John Doe</h1>
+
+        <h2>Frontend Developer</h2>
+
+        <p>
+            I design beautiful, modern and responsive websites
+            with clean code and elegant user experiences.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#" class="btn">Download CV</a>
+
+            <a href="#contact" class="btn-outline">Hire Me</a>
+
+        </div>
+
+        <div class="social-icons">
+
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+            <a href="#"><i class="fab fa-github"></i></a>
+
+            <a href="#"><i class="fab fa-instagram"></i></a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43d?w=600" alt="Profile">
+
+    </div>
+
+</section>
+
+
+<!--==================== ABOUT ====================-->
+
+<section class="about" id="about">
+
+    <div class="about-image">
+
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43d?w=600" alt="About">
+
+    </div>
+
+    <div class="about-content">
+
+        <h2>About Me</h2>
+
+        <p>
+
+            I'm a passionate web developer who loves building
+            responsive, modern and attractive websites.
+
+            I enjoy turning ideas into real digital experiences
+            through HTML, CSS and JavaScript.
+
+        </p>
+
+        <div class="about-info">
+
+            <div>
+
+                <h3>2+</h3>
+
+                <p>Years Experience</p>
+
+            </div>
+
+            <div>
+
+                <h3>50+</h3>
+
+                <p>Projects</p>
+
+            </div>
+
+            <div>
+
+                <h3>20+</h3>
+
+                <p>Happy Clients</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 
 
 
-<!-- .container1>.box*5{box-$} -->
-<div class="container1">
-    <div class="box">box-1</div>
-    
-    <div class="box">box-2</div>
-    
-    <div class="box">box-3</div>
-    
-    <div class="box">box-4</div>
-    
-    <div class="box">box-5</div>
-</div>
+<!--==================== SKILLS ====================-->
 
-<br>
+<section class="skills" id="skills">
+
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skill-container">
+
+        <div class="skill-card">
+
+            <i class="fab fa-html5"></i>
+
+            <h3>HTML5</h3>
+
+        </div>
+
+        <div class="skill-card">
+
+            <i class="fab fa-css3-alt"></i>
+
+            <h3>CSS3</h3>
+
+        </div>
+
+        <div class="skill-card">
+
+            <i class="fab fa-js"></i>
+
+            <h3>JavaScript</h3>
+
+        </div>
+
+        <div class="skill-card">
+
+            <i class="fab fa-react"></i>
+
+            <h3>React</h3>
+
+        </div>
+
+        <div class="skill-card">
+
+            <i class="fab fa-github"></i>
+
+            <h3>GitHub</h3>
+
+        </div>
+
+        <div class="skill-card">
+
+            <i class="fas fa-database"></i>
+
+            <h3>MySQL</h3>
+
+        </div>
+
+    </div>
+
+</section>
 
 
-<div class="container2">
-    <div class="user">User-Number-1</div>
-    <div class="user">User-Number-2</div>
-    <div class="user">User-Number-3</div>
-    <div class="user">User-Number-4</div>
-    <div class="user">User-Number-5</div>
-</div>
+
+<!--==================== PROJECTS ====================-->
+
+<section class="projects" id="projects">
+
+    <h2 class="section-title">Latest Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+
+            <img src="https://picsum.photos/400/250?1">
+
+            <h3>E-Commerce Website</h3>
+
+            <p>
+
+                Modern online shopping website
+                built with HTML CSS JavaScript.
+
+            </p>
+
+            <a href="#">View Project</a>
+
+        </div>
 
 
 
+        <div class="project-card">
+
+            <img src="https://picsum.photos/400/250?2">
+
+            <h3>Portfolio Website</h3>
+
+            <p>
+
+                Personal responsive portfolio
+                with elegant animations.
+
+            </p>
+
+            <a href="#">View Project</a>
+
+        </div>
 
 
 
+        <div class="project-card">
+
+            <img src="https://picsum.photos/400/250?3">
+
+            <h3>Restaurant Website</h3>
+
+            <p>
+
+                Beautiful landing page with
+                modern responsive layout.
+
+            </p>
+
+            <a href="#">View Project</a>
+
+        </div>
+
+    </div>
+
+</section>
 
 
 
-    
+<!--==================== CONTACT ====================-->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <form>
+
+        <input type="text" placeholder="Your Name">
+
+        <input type="email" placeholder="Email">
+
+        <textarea placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+
+
+<!--==================== FOOTER ====================-->
+
+<footer>
+
+    <h2>John Doe</h2>
+
+    <p>© 2026 All Rights Reserved</p>
+
+</footer>
+
 </body>
 </html>
